@@ -1,8 +1,8 @@
 {
   "manifestVersion": 1,
   "contractVersion": "1.0.0",
-  "latestReleaseTag": "v1.0.1112-45851703114",
-  "catalogTree": "ffd6e313f741828b0c987b159d8f560085474bb4",
+  "latestReleaseTag": "v1.0.1129-47321703519",
+  "catalogTree": "c71260becbec342fb7d9dc1f2f9bc3aa15aa9ad6",
   "updates": [
     {
       "id": "update_1792258565269",
@@ -1125,6 +1125,12 @@
       "assetName": "update_1795707760623.json",
       "sha256": "09822b57d0e29b6ea64a2855e2a997b8f6a6eb2f5da45f6377e4d26242fb5be8",
       "releaseTag": "v1.0.1112-45851703114"
+    },
+    {
+      "id": "update_1796382261505",
+      "assetName": "update_1796382261505.json",
+      "sha256": "bf70fc5df3f8092b25fd7708d64450eb33a15120fc8e68e7c7aa637f1101c117",
+      "releaseTag": "v1.0.1129-47321703519"
     }
   ]
 }
