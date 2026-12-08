@@ -7,6 +7,8 @@ This repository holds the **Catalog**: the current version of every published ly
 
 Clone the repository, or use **Code → Download ZIP** on GitHub. Everything is in `lyrics/`.
 
+To build an app, website or agent on the Catalog and keep it current, follow [INTEGRATING.md](INTEGRATING.md).
+
 To browse on GitHub, open [`index/`](index/): one page per category, listing titles by personality, each linking to its file.
 
 ## Layout
